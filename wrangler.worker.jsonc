@@ -1,0 +1,11 @@
+// Only needed if deepmem.net is served by a Cloudflare *Worker* (not a Pages project).
+// Change "name" to the existing Worker's name, then run:  npx wrangler deploy -c wrangler.worker.jsonc
+{
+  "name": "deepmem",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
